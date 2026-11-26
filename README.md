@@ -34,12 +34,6 @@
 
 本機瀏覽：用任一靜態伺服器開啟專案根目錄（例如 VS Code 的 Live Server），再打開 `home.html`。
 
-## 🙋 我負責的部分（胡芸毓）
-
-- 以 PO 身分統籌進度、訂定開會規範，並規劃與帶組員學寫程式（練習場見 [ReactTeamTest](https://github.com/Medical-Services-Team/ReactTeamTest)）。
-- 接洽醫療人員，了解專業知識與真實需求。
-- 前端開發：「我的任務」、討論區、「我的作品」，以及共用的頁首和側欄。
-
 ## 📍 完成到哪
 
 - ✅ 介面原型可在 GitHub Pages 瀏覽。
